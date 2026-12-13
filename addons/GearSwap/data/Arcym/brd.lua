@@ -282,7 +282,7 @@ function init_gear_sets()
 		neck="Moonbow whistle +1", --CHR +23, MAcc +23 
 		ear1="Regal earring", --CHR +10 (set bonus: +30 Acc/RAcc/MAcc)
 		ear2="Fili earring +2", --Sing +12, Enm -9, MND+7, CHR+7, MAcc +16, Acc +16, DT -6%
-		body="Fili hongreline +3", --CHR +48, Singing skill +24, Wind skill +24, Song dur +14%
+		body="Brioso justaucorps +4", 
 		hands="Brioso cuffs +4", --Lullaby+
 		ring1="Stikini ring", --Magic skills +5, MAcc +8
 		ring2="Metamorph ring +1",
@@ -302,8 +302,7 @@ function init_gear_sets()
 		neck="Incanter's torque", --Magic skill+10
 		ear1="Regal earring", --CHR +10 (set bonus: +30 Acc/RAcc/MAcc)
 		ear2="Gersemi earring", --String+10
-		--need brioso justaucorps here
-		body="Fili hongreline +3", --CHR +48, Singing skill +24, Wind skill +24, Song dur +14%
+		body="Brioso justaucorps +4", 
 		hands="Brioso cuffs +4", --Lullaby+
 		ring1="Stikini ring", --Magic skills +5, MAcc +8
 		ring2="Metamorph ring +1",
@@ -383,7 +382,7 @@ function init_gear_sets()
 		neck="Moonbow whistle +1", --CHR +23, MAcc +23 
 		ear1="Regal earring", --CHR +10 (set bonus: +60 MAcc)
 		ear2="Fili earring +2", --Sing +12, Enm -9, MND+7, CHR+7, MAcc +16, Acc +16, DT -6%
-		body="Fili hongreline +3", --CHR +48, Singing skill +24, Wind skill +24, Song dur +14%
+		body="Brioso justaucorps +4", 
 		hands="Brioso cuffs +4", --MAcc +58, CHR+41, set bonus
 		ring1="Stikini ring", --Magic skills +5, MAcc +8
 		ring2="Metamorph ring +1",
@@ -427,7 +426,7 @@ function init_gear_sets()
 		neck="Null loop",
 		ear1="Regal earring", --CHR +10 (set bonus: +30 Acc/RAcc/MAcc)
 		ear2="Fili earring +2", --Sing +12, Enm -9, MND+7, CHR+7, MAcc +16, Acc +16, DT -6%
-		body="Fili hongreline +3", --CHR +48, Singing skill +24, Wind skill +24, Song dur +14%
+		body="Brioso justaucorps +4", 
 		hands="Brioso cuffs +4", --MAcc +58, CHR+41, set bonus
 		ring1="Stikini ring", --Magic skills +5, MAcc +8
 		ring2="Metamorph ring +1",
