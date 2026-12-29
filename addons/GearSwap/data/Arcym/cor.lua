@@ -188,13 +188,13 @@ function init_gear_sets()
     -- Idle sets
     sets.idle = {ammo=gear.RAbullet,
         head="Nyame helm",neck="Warder's charm +1",ear1="Infused earring",ear2="Eabani earring",
-        body="Adamantite armor",hands="Nyame gauntlets",ring1="Murky ring",ring2="Shneddick ring",
+        body="Adamantite armor",hands="Nyame gauntlets",ring1="Shneddick ring",ring2="Murky ring",
         back="Archon cape",waist="Carrier's sash",legs="Nyame flanchard",feet="Nyame sollerets"}
 
     --Replace this with a real ring once we get one :)
-    sets.RollersRing = {} --{ring2="Naji's loop"}
+    sets.RollersRing = {ring2="Roller's ring"}
 	
-    sets.Kiting = {ring2="Shneddick ring"}
+    sets.Kiting = {ring1="Shneddick ring"}
 	
 	--------------------------------------
 	-- Weapons
