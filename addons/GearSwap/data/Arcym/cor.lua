@@ -191,7 +191,6 @@ function init_gear_sets()
         body="Adamantite armor",hands="Nyame gauntlets",ring1="Shneddick ring",ring2="Murky ring",
         back="Archon cape",waist="Carrier's sash",legs="Nyame flanchard",feet="Nyame sollerets"}
 
-    --Replace this with a real ring once we get one :)
     sets.RollersRing = {ring2="Roller's ring"}
 	
     sets.Kiting = {ring1="Shneddick ring"}
@@ -304,7 +303,6 @@ function job_buff_change(buff,gain)
 		if not gain then
             rollname = string.sub(buff, 1, -6)
             active11rolls[rollname] = nil
-            add_to_chat(167, 'lost: '..rollname..'. Active 11 rolls: : '..dump(active11rolls))
             if count(active11rolls) == 0 then
                 state.RollersRing:set(false)
                 handle_equipping_gear(player.status)
